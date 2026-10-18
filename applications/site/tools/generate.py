@@ -452,3 +452,39 @@ if __name__ == "__main__":
              '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n')
     (SITE / "index.html").write_text(shell + page[:cut] + "\n</head>\n<body>\n" + page[cut:] + "\n</body>\n</html>\n")
     print(f"{len(data)} roles, {len(data) * 2} documents, index.html {(SITE / 'index.html').stat().st_size // 1024} KB")
+
+    # Weekly feed for the applicant's external application agent (see applications/feed/README.md).
+    import datetime
+    feed_dir = SITE.parent / "feed"
+    feed_dir.mkdir(exist_ok=True)
+    seen_path = feed_dir / "seen.json"
+    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
+    today = datetime.date.today().isoformat()
+    for r in data:
+        seen.setdefault(r["id"], today)
+    seen_path.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
+    run_date = max(seen.values())
+
+    def feed_role(r):
+        return dict(
+            id=r["id"], first_seen=seen[r["id"]], is_new=seen[r["id"]] == run_date,
+            title=r["title"], employer=r["employer"], location=r["location"], pay=r["pay"], posted=r["posted"],
+            kind=r["kind"], rank=r["rank"], apply_url=r["url"], verified=r["descKind"] == "full",
+            source=r["source"], search_note=r["searchNote"],
+            blockers=[t for s, t in r["fit"] if s in ("gap", "warn")],
+            cover_letter=dict(subject=r["letter"]["subject"], body=r["letter"]["text"]),
+            resume=r["resume"],
+            files=dict(cover_letter=f"applications/site/{r['docs']['letter']}", resume=f"applications/site/{r['docs']['resume']}"),
+        )
+
+    feed_roles = sorted((feed_role(r) for r in data), key=lambda x: (x["rank"], x["id"]))
+    meta = dict(
+        generated=today, run_date=run_date,
+        applicant=dict(name=F.FULL_NAME, email=F.EMAIL, phone=F.PHONE, npi=F.NPI),
+        note=("is_new is true for roles first seen in the latest weekly run. Roles with a non-empty blockers list have "
+              "gaps or warnings from the fit check. verified=false means the posting text came from a search summary."),
+    )
+    (feed_dir / "latest.json").write_text(json.dumps(dict(meta, roles=feed_roles), indent=1, ensure_ascii=False) + "\n")
+    new = [x for x in feed_roles if x["is_new"]]
+    (feed_dir / "new-this-week.json").write_text(json.dumps(dict(meta, roles=new), indent=1, ensure_ascii=False) + "\n")
+    print(f"feed: {len(feed_roles)} roles, {len(new)} new as of {run_date}")
