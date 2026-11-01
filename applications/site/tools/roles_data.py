@@ -1211,4 +1211,144 @@ ROLES = [
          fit=[("gap", "Your Illinois license is in process. Credentialing cannot finish until it is issued."),
               ("warn", "The annualized $150–190k works out to about $72–91/hr, under your $100 target."),
               ("info", "Mixed urgent care, family medicine and EM, not a pure EM assignment.")]),
+
+    # ------------------------------------------------------------------ Monthly search, Nov 1, 2026
+    dict(id="new-solutions-pa-primary-care-woodland", group=G_PRIM, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. New Solutions, Inc, Physician Assistant, Primary Care, "
+            "Woodland, California, full time, on site, with medical, dental, vision, paid time off, life insurance "
+            "and retirement. Indeed shows $170–190k a year (posted Oct 29, 2026); ZipRecruiter shows $100.8–136.6k "
+            "for what looks like the same listing."),
+         title="Physician Assistant, Primary Care", employer="New Solutions, Inc", location="Woodland, CA",
+         pay="$170–190k/yr (Indeed); $100.8–136.6k/yr (ZipRecruiter)", annual=190000, posted="2026-10-29", source=IND,
+         url="https://to.indeed.com/aac4cszrjys7",
+         hook="A full-time primary care PA role in Woodland, in the Sacramento area, builds on my family medicine, "
+              "internal medicine and primary care rotations.",
+         gap="I have not worked as a PA in an outpatient primary care clinic, and I would expect to be trained in the "
+             "clinic's workflow.",
+         fit=[LIC, ("warn", "The two job boards show very different pay. Indeed says $170–190k and ZipRecruiter says "
+                            "$100.8–136.6k. Ask which is right before you apply."),
+              ("ok", "Woodland is in Yolo County next to Sacramento, and primary care matches your family medicine, "
+                     "internal medicine and primary care rotations."),
+              ("info", "Several recruiters (MJR Recruiting, Genie Matthews and Associates, USA Staffing Network, Client "
+                       "Growth Resources) list Woodland PA roles at $145–190k that may be this same job."),
+              ("warn", "Posting details were not captured. Read the full listing for scope and schedule.")]),
+
+    dict(id="welbehealth-primary-care-np-pa-sacramento", group=G_PRIM, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. Welbehealth, Primary Care Provider, Nurse Practitioner / "
+            "Physician Assistant, Sacramento, California, full time, on site, $150–190k a year, with medical, vision, "
+            "dental, paid time off and retirement. Posted about nine days before this search."),
+         title="Primary Care Provider, Nurse Practitioner / Physician Assistant", employer="Welbehealth",
+         location="Sacramento, CA", pay="$150–190k/yr", annual=190216, posted="2026-10-23", source=ZR,
+         url=zr("Cp8BChZZREM0a0pTbWhZcFUtWFFCa0piOUtnEiQwMWExOTc2OS0xOGMwLTczMjAtODRmMi0yZjJiNDI2ZGQ2ZDYaW0FBRU4yTE9zZE9vOU5HblBSRUJLX2NVdnF3bEZJQ1huZ2NVMHdORjgzeWlmR01ZT2tBc1NRLXlBaEgxcXF2ZnJBOVJRVFRmajZuSHNyQ0JQQ2VmRWg2S0dRNzggya0FEAEYya0F"),
+         hook="A full-time primary care role in Sacramento that is open to physician assistants would build on my "
+              "primary care, family medicine and internal medicine rotations.",
+         gap="I have not worked as a PA in an outpatient primary care clinic, and I would expect to be trained in the "
+             "clinic's workflow.",
+         fit=[LIC, ("ok", "Local to Sacramento, and the pay is well above your minimum."),
+              ("ok", "Primary care, family medicine and internal medicine rotations apply."),
+              ("warn", "Posting details were not captured. Read the full listing for patient population, visit "
+                       "volume and schedule.")]),
+
+    dict(id="community-behavioral-derm-pa-woodland", group=G_SPEC, kind="pa", track="derm", desc=(
+            "Search summary. Full posting not captured. Community Behavioral Health, Dermatology Physician Assistant, "
+            "Woodland, California, full time, $150–250k a year. Posted Oct 7, 2026."),
+         title="Dermatology Physician Assistant", employer="Community Behavioral Health", location="Woodland, CA",
+         pay="$150–250k/yr", annual=250000, posted="2026-10-07", source=IND,
+         url="https://to.indeed.com/aadyf8xtx7z2",
+         hook="A dermatology PA role in Woodland, in the Sacramento area, would let me build on my dermatology "
+              "rotation.",
+         gap="My dermatology experience is one clinical rotation in West Des Moines, and I would expect to be trained "
+             "in the practice's procedures.",
+         fit=[LIC, ("gap", "Your dermatology experience is one rotation. Many dermatology PA roles ask for prior "
+                           "dermatology work, and this posting's requirements were not captured."),
+              ("ok", "Woodland is in Yolo County next to Sacramento, and the pay is well above your minimum."),
+              ("info", "Same employer as the Primary Care PA role in Woodland already on this page.")]),
+
+    dict(id="objectivehealth-crc1-folsom", group=G_RES, kind="research", track="research", desc=(
+            "Search summary. Full posting not captured. ObjectiveHealth, Clinical Research Coordinator I, Folsom, "
+            "California, full time, on site. Indeed shows $55.1–78.2k a year and ZipRecruiter shows $52–69k. Posted "
+            "Oct 30, 2026."),
+         title="Clinical Research Coordinator I", employer="ObjectiveHealth", location="Folsom, CA",
+         pay="$55–78k/yr", annual=78153, posted="2026-10-30", source=IND,
+         url="https://to.indeed.com/aafykkbqwvhs",
+         hook="An entry-level coordinator role in Folsom would let me use my breast and gynecologic oncology trial "
+              "experience while I complete licensure.",
+         fit=[("warn", "Pay tops out around $78k, far below your $110k minimum and a PA salary. Only a fallback or "
+                       "side option."),
+              ("ok", "Your IU Simon CRA role (managing breast and gynecologic oncology trials, sponsor updates, record "
+                     "keeping) matches coordinator duties."),
+              ("info", "Same employer as the Clinical Research Coordinator II in Folsom already on this page.")]),
+
+    dict(id="guttenberg-prn-ed-hospitalist-np-pa", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary. Full posting not captured. Guttenberg Municipal Hospital, PRN ED/Hospitalist NP/PA, "
+            "Guttenberg, Iowa, PRN. Indeed shows an annualized $89.7–147.7k and no hourly rate. Posted Oct 12, 2026. "
+            + NOTOPEN_TEXT),
+         title="PRN ED/Hospitalist NP/PA", employer="Guttenberg Municipal Hospital", location="Guttenberg, IA",
+         pay="$89.7–147.7k/yr annualized; hourly not shown", annual=None, posted="2026-10-12", source=IND,
+         url="https://to.indeed.com/aa6gcjln49bm",
+         hook="A PRN role covering the emergency department and hospitalist service at Guttenberg Municipal Hospital "
+              "is the kind of Iowa emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the hourly rate, and how the emergency department and "
+             "hospitalist coverage is split? My resume is attached.",
+         fit=[("ok", "Iowa PRN role that includes the emergency department, where you are licensed."),
+              ("warn", "The role is ED and hospitalist, and you have no inpatient hospitalist employment on your "
+                       "resume. Ask how much of the work is inpatient."),
+              ("warn", "Pay is shown only as an annualized figure. Ask for the hourly rate and whether it reaches "
+                       "$100/hr."),
+              ("info", "Guttenberg is a small town in northeast Iowa along the Mississippi River.")]),
+
+    dict(id="locumjobsonline-locum-pa-em-waterloo", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=3, desc=(
+            "Search summary. Full posting not captured. LocumJobsOnline, Locum Physician Assistant (PA), Emergency "
+            "Medicine, Waterloo, Iowa, full time, on site, $75–121 per hour (annualized $150–242k), with medical, "
+            "vision, dental and retirement. Posted about 13 days before this search. " + NOTOPEN_TEXT),
+         title="Locum Physician Assistant (PA), Emergency Medicine ($75–121/hr, Waterloo, IA)",
+         employer="LocumJobsOnline", location="Waterloo, IA", pay="$75–121/hr", annual=None, posted="2026-10-19",
+         source=ZR,
+         url=zr("Cp8BChZBX1F4TVFXVnR6NUFHc044R2xVcG5nEiQwMWExOTc2OS0xOGU2LTdkNjEtYjZjMy01ODVkNWZjMTNjMWUaW0FBSE15SUFNWUtGZUxscFpGS0hYSDNqb01xbXVEZEZTa09FVDhqZTg4X1RLMHdPZTlkSk1aSWhzemRvQUhlbk9TSEk3Ml9OZ0xRcFItQlR4Mi1lZGc4bXVLa3cgya0FEAEYya0F"),
+         hook="A locum emergency medicine assignment in Waterloo, Iowa is a direct continuation of the work I do now.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me which agency holds this assignment, the all-in hourly rate, the shift schedule and the "
+             "credentialing steps? My resume is attached.",
+         fit=[("ok", "Iowa locum PA role in emergency medicine, where you are licensed."),
+              ("warn", "Waterloo is where you work now. Check whether this is your own employer's ED and whether your "
+                       "contract allows outside locum work."),
+              ("warn", "The range is $75–121/hr. Only the top reaches your $100 target, so ask for the actual rate."),
+              ("info", "The $75–121 range matches the Weatherby Iowa posting and the Waterloo CompHealth listing on this "
+                       "page, so it may be the same assignment advertised by several agencies. Ask which one holds it."),
+              COMMON]),
+
+    dict(id="amn-locum-er-np-pa-hillsboro-il", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=3, desc=(
+            "Search summary, undated. AMN Healthcare, locum tenens emergency room advanced practice posting in "
+            "Hillsboro, Illinois, $105 per hour, as shown in a web search summary. The page address names a nurse "
+            "practitioner posting while the search summary said NP/PA, so PA eligibility is unconfirmed. Other AMN "
+            "PA ER postings in the same search were dated May 2025, so this one may be stale. " + NOTOPEN_TEXT),
+         title="Locum Tenens Emergency Room NP/PA (Hillsboro, IL)", employer="AMN Healthcare",
+         location="Hillsboro, IL", pay="$105/hr", annual=None, posted="", source="Web search (AMN Healthcare, not opened)",
+         url="https://www.amnhealthcare.com/careers/advanced-practice/apply/locum-tenens-emergency-room-nurse-practitioner-advanced-practice-jobs-in-hillsboro-il/",
+         hook="An emergency room locum assignment in Hillsboro, Illinois is the kind of emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana, and my Illinois license application is in process.",
+         ask="Could you tell me whether PAs are eligible for this assignment, whether it is still open, and the "
+             "Illinois licensure and credentialing steps? My resume is attached.",
+         fit=[("gap", "Your Illinois license is in process. Credentialing cannot finish until it is issued."),
+              ("gap", "The page address says nurse practitioner. Ask whether PAs are considered."),
+              ("warn", "The listing has no date, and other AMN PA ER postings in the same search were from May 2025. "
+                       "Confirm it is still open."),
+              ("ok", "$105/hr would meet your $100 target if it is accurate."),
+              COMMON]),
+
+    dict(id="hayes-locum-np-pa-indiana", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=3, desc=(
+            "Search summary, undated. Hayes Locums, Locum Tenens NP or PA opportunity in Indiana. Specialty, facility, "
+            "pay and dates were not captured, and the title does not say emergency medicine. " + NOTOPEN_TEXT),
+         title="Locum Tenens NP or PA Opportunity in Indiana", employer="Hayes Locums", location="Indiana",
+         pay="Not listed", annual=None, posted="", source="Web search (Hayes Locums, not opened)",
+         url="https://www.hayeslocums.com/?p=2928",
+         hook="Hayes Locums' Indiana opportunity for NPs and PAs would let me take locum work in a state where I am "
+              "licensed.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me which facility and specialty this is, whether it is emergency medicine, the pay, and "
+             "the credentialing steps? My resume is attached.",
+         fit=[("ok", "Open to PAs, in Indiana, where you are licensed."),
+              ("warn", "The specialty, facility, pay and dates were not captured, and it may not be emergency medicine."),
+              ("warn", "The listing has no date. Confirm it is still open.")]),
 ]
