@@ -480,10 +480,10 @@ ROLES = [
 
     dict(id="gcs-group-pa-np-carmichael", group=G_ED, kind="pa", track="urgent", desc=(
             "Search summary. Full posting not captured. Physician Assistant / Nurse Practitioner, Carmichael, "
-            "$135–165k/yr, full-time, posted Sept 21."),
+            "$135–165k/yr, full-time, posted Sept 21 and listed again Nov 9, 2026."),
          title="Physician Assistant (PA) / Nurse Practitioner (NP)", employer="GCS Group Inc.",
-         location="Carmichael, CA", pay="$135–165k/yr", annual=165000, posted="2026-09-21", source=PKG,
-         url="https://to.indeed.com/aamsgcqwrmnp",
+         location="Carmichael, CA", pay="$135–165k/yr", annual=165000, posted="2026-11-09", source=PKG,
+         url="https://to.indeed.com/aaj2rjpnjsjn",
          hook="GCS Group's Carmichael role appeared in urgent care results, which is the setting I am looking for.",
          fit=[LIC, ("warn", "Specialty not clear from the result. Read the full listing."),
               ("ok", "Pay is above your minimum.")]),
@@ -1351,4 +1351,198 @@ ROLES = [
          fit=[("ok", "Open to PAs, in Indiana, where you are licensed."),
               ("warn", "The specialty, facility, pay and dates were not captured, and it may not be emergency medicine."),
               ("warn", "The listing has no date. Confirm it is still open.")]),
+
+    # ------------------------------------------------------------------ Monthly search, Dec 1, 2026
+    dict(id="rocklin-urgent-care-pa-np", group=G_ED, kind="pa", track="urgent", desc=(
+            "Search summary. Full posting not captured. Rocklin Urgent Care, Physician Assistant / Nurse "
+            "Practitioner, Rocklin, California, part time, $135–165k a year. Posted Nov 2, 2026."),
+         title="Physician Assistant / Nurse Practitioner (urgent care)", employer="Rocklin Urgent Care",
+         location="Rocklin, CA", pay="$135–165k/yr (part time)", annual=165000, posted="2026-11-02", source=IND,
+         url="https://to.indeed.com/aalvwh6jbzzb",
+         hook="An urgent care role in Rocklin, in the greater Sacramento area, matches the pace and breadth of my "
+              "emergency department experience.",
+         fit=[LIC, ("ok", "Urgent care fits your ED experience, and Rocklin is in the greater Sacramento area."),
+              ("warn", "Listed as part time. Ask about hours and whether full-time is possible."),
+              ("warn", "Posting details were not captured. Read the full listing for scope and schedule.")]),
+
+    dict(id="wellstatmd-np-pa-urgent-care-rancho-cordova", group=G_ED, kind="pa", track="urgent", desc=(
+            "Search summary. Full posting not captured. WellstatMD, Nurse Practitioner / Physician Assistant "
+            "(NP/PA) Urgent Care, Rancho Cordova, California, part time, $78–120k a year. Posted Nov 10, 2026."),
+         title="Nurse Practitioner / Physician Assistant (NP/PA), Urgent Care", employer="WellstatMD",
+         location="Rancho Cordova, CA", pay="$78–120k/yr (part time)", annual=120000, posted="2026-11-10", source=IND,
+         url="https://to.indeed.com/aazbnmxbs84z",
+         hook="An urgent care role in Rancho Cordova, in the Sacramento area, would use the volume and procedures of "
+              "my emergency department work.",
+         fit=[LIC, ("warn", "Part time, and the pay tops out around $120k. The low end is under your $110k minimum."),
+              ("ok", "Urgent care fits your ED experience, and Rancho Cordova is next to Sacramento."),
+              ("warn", "Posting details were not captured. Read the full listing for scope and schedule.")]),
+
+    dict(id="california-ivf-np-pa-sacramento", group=G_SPEC, kind="pa", track="wh", desc=(
+            "Search summary. Full posting not captured. California IVF, Nurse Practitioner / Physician Assistant, "
+            "Sacramento, California, full time, on site, $116.1–150.2k a year, with medical, dental, paid time off, "
+            "life insurance and retirement. Posted about four weeks before this search (about Nov 4, 2026)."),
+         title="Nurse Practitioner / Physician Assistant", employer="California IVF", location="Sacramento, CA",
+         pay="$116.1–150.2k/yr", annual=150200, posted="2026-11-04", source=ZR,
+         url=zr("Cp8BChZpbDIyNlpNRDVmSGNPaGFEUlMxLXBnEiQwMWEyMzFlOC0xNWFhLTc1N2MtOTNkZi0zNTg1ZDk2NzdjMzgaW0FBRkN4Z3NpWldrWEdONmJIdTVKcnBRRmYtNm1Ub0pCQWlBRHR6elg2SGR0ckYzM01WMDhQLXBwdGtQbFVUM2luYUFBb3JJeFkzU241bm1taFk4T0tDcDdrU2cgya0FEAEYya0F"),
+         hook="A fertility clinic role in Sacramento that is open to PAs would build on my women's health rotation.",
+         gap="I have not practiced in reproductive endocrinology or fertility care beyond my women's health rotation, "
+             "and I would expect to be trained in the clinic's protocols.",
+         fit=[LIC, ("ok", "Local to Sacramento, full time, and the pay is above your minimum."),
+              ("warn", "Fertility care is a different focus from your ED work. Your only women's health experience is "
+                       "one rotation in Nevada, Iowa and the first trimester bleeding cases you see in the ED."),
+              ("warn", "Posting details were not captured. Read the full listing for duties and schedule.")]),
+
+    dict(id="talent-match-pa-mental-health-woodland", group=G_SPEC, kind="pa", track="bh", desc=(
+            "Search summary. Full posting not captured. Talent Match Recruiting, Physician Assistant, Mental "
+            "Health, Woodland, California, full time, on site, $155–175k a year, with medical, dental, vision, paid "
+            "time off and retirement. Posted about 19 days before this search (about Nov 12, 2026). This is a "
+            "recruiter posting and may be the same job as the Community Behavioral Health roles in Woodland."),
+         title="Physician Assistant (PA), Mental Health", employer="Talent Match Recruiting", location="Woodland, CA",
+         pay="$155–175k/yr", annual=175000, posted="2026-11-12", source=ZR,
+         url=zr("Cp8BChZJeGJJOXZZNXdaM2MtUnN6c1BjLUVBEiQwMWEyMzFlOC0xNWFhLTc1N2UtYmQ0MC00MDNhYzFjZTg3NzUaW0FBR1NhVE1EWndTZ0I4U3ZtQ3hyazhCNGQ4N1pjQ0pJWGFOa3JVZ3RlSVRNYzdwVVl3TFB3VUttb2lDZHI4UWVGTEItVjB4bXl4NjlIUUZTLXh5eUE3Tld3TmMgya0FEAEYya0F"),
+         hook="A mental health PA role in Woodland, in the Sacramento area, would build on my behavioral and mental "
+              "health rotation.",
+         gap="My behavioral health experience is one clinical rotation in Des Moines, and I would expect to be "
+             "trained in the clinic's approach.",
+         fit=[LIC, ("gap", "Your behavioral health experience is one rotation. Check whether the role expects "
+                           "psychiatric experience or prescribing in a behavioral setting."),
+              ("ok", "Woodland is in Yolo County next to Sacramento, and the pay is well above your minimum."),
+              ("info", "This is a recruiter posting and may be the same job as the Community Behavioral Health roles "
+                       "in Woodland already on this page.")]),
+
+    dict(id="iqvia-crc-sacramento", group=G_RES, kind="research", track="research", desc=(
+            "Search summary. Full posting not captured. IQVIA, Clinical Research Coordinator, Sacramento, "
+            "California, part time or full time, on site, $90.2–175.1k a year. Posted about 22 days before this "
+            "search (about Nov 9, 2026)."),
+         title="Clinical Research Coordinator", employer="IQVIA", location="Sacramento, CA",
+         pay="$90.2–175.1k/yr", annual=175100, posted="2026-11-09", source=ZR,
+         url=zr("Cp8BChZVbHJqTmZzcDRUc1Q0bGNZVnIzMmJREiQwMWEyMzFlOC0xNWNmLTdjYTgtOGZkOS05OTQ2ZDVhNzU1YjUaW0FBRklDSVVfUV81dkM4aGhNdktKc3hCbzFmbTFnMUUydUxnNGZseGZrdW9DejNMU3MzeFk3VlhaMWFab3lseU5aeWhLazdONUxVX19TLVhFeTdUY283bVFsTlkgya0FEAIYya0FIscBaHR0cHM6Ly90bmwyLmpvbWV0ZXIuY29tL3YyL2pvYj9qeD01djd5bTVkZWI3MzU5NGU2MmExNDU2OWQ2NDljMmM0NzZlNTY3REVBQjZBQzdBQUFRQUFBQUFCUFEmano9NTYxd2tjMWNkZWYyNDU2OTRmNjhhNGRmM2E2MmYxZmMyZjFlYkJRQU1BQlFLQUFBUUFBQUJBQUZBJnNvdXJjZT1BUFBMSUNBTlRfU09VUkNFLTMtMjA2MyZjaWQ9W2NsaWNrX2lkXQ%3D%3D"),
+         hook="A coordinator role at IQVIA in Sacramento would let me use my breast and gynecologic oncology trial "
+              "experience in a sponsor-facing research organization.",
+         fit=[("warn", "The pay range is wide ($90.2–175.1k) and the low end is under your $110k minimum. Ask where "
+                       "this role sits."),
+              ("ok", "Your IU Simon CRA role (managing breast and gynecologic oncology trials, sponsor updates, record "
+                     "keeping) matches coordinator duties."),
+              ("warn", "Requirements were not captured. Check whether it asks for coordinator experience or a "
+                       "therapeutic area you have not worked in.")]),
+
+    dict(id="mercyone-elkader-locum-pa-em-152", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=0, desc=(
+            "Search summary, undated. DocCafe lists several postings for Locum Physician Assistant (PA), Emergency "
+            "Medicine, Elkader, Iowa. A web search summary gives a locum rate of $152 an hour, with overtime at $212 "
+            "an hour and lodging and travel reimbursement, and describes the PA as the sole on-site provider covering "
+            "the emergency department and the Med/Surg unit. One of the Elkader postings covered dates from "
+            "December 2025 through May 2026, so these may be old. The posting does not name the staffing agency. "
+            + NOTOPEN_TEXT),
+         title="Locum PA, Emergency Medicine (Elkader, IA, $152/hr)", employer="DocCafe (MercyOne Elkader Medical Center)",
+         location="Elkader, IA", pay="$152/hr (overtime $212/hr)", annual=None, posted="",
+         source="DocCafe (via web search, not opened)",
+         url="https://www.doccafe.com/job/physician/emergency-medicine/20142265/locum-physician-assistant-pa-emergency-medicine-elkader-ia",
+         hook="A locum emergency medicine assignment in Elkader, Iowa at a rural hospital is the kind of Iowa emergency "
+              "work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this assignment is still open, the dates and shifts, how the sole-provider "
+             "coverage is supported with physician backup, and the credentialing steps? My resume is attached.",
+         fit=[("ok", "Iowa locum PA role in emergency medicine, where you are licensed, at $152/hr, well above your "
+                     "$100 target."),
+              ("warn", "The listing is undated, and one of the Elkader postings covered December 2025 through May "
+                       "2026. Confirm there is a current assignment."),
+              ("warn", "Reported as the sole on-site provider covering the ED and the Med/Surg unit. That is a lot "
+                       "with about one year of experience. Ask about physician backup and transfer support."),
+              ("info", "Elkader is in northeast Iowa. Lodging and travel reimbursement are listed."),
+              COMMON]),
+
+    dict(id="mercyone-elkader-prn-app-ed", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. MercyOne Elkader Medical Center, Elkader, Iowa: APP, PRN inpatient and "
+            "emergency department coverage, listed on PracticeMatch. Pay is not listed in the summary. A web search "
+            "summary describes the role as the sole on-site provider covering the emergency department and the "
+            "Med/Surg unit. " + NOTOPEN_TEXT),
+         title="APP, PRN Inpatient ED (Elkader)", employer="MercyOne Elkader Medical Center", location="Elkader, IA",
+         pay="Not listed", annual=None, posted="", source="PracticeMatch (via web search)",
+         url="https://www.practicematch.com/advanced-practitioners/job-details.cfm/1098243",
+         hook="A PRN advanced practice role covering the emergency department and inpatient unit at MercyOne Elkader "
+              "is the kind of Iowa emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the PRN schedule, the pay, and how physician "
+             "backup works for the emergency department and inpatient coverage? My resume is attached.",
+         fit=[("ok", "Iowa PRN role at a rural hospital, where you are licensed."),
+              ("warn", "Reported as the sole on-site provider for the ED and Med/Surg. Ask about backup, and note you "
+                       "have about one year of experience."),
+              ("warn", "Pay is not listed. Ask whether it reaches $100/hr, since the DocCafe locum version of this "
+                       "site shows $152/hr."),
+              ("warn", "The listing has no date. Confirm it is still open.")]),
+
+    dict(id="mercyone-oelwein-ed-pa", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. MercyOne Oelwein Medical Center, Oelwein, Iowa: Emergency Medicine Physician "
+            "Assistant, with full-time, part-time or PRN options. A web search summary describes a critical access "
+            "emergency department with single-physician coverage and 12-hour shifts. Pay is not listed. "
+            + NOTOPEN_TEXT),
+         title="Emergency Medicine Physician Assistant (full time, part time or PRN)",
+         employer="MercyOne Oelwein Medical Center", location="Oelwein, IA", pay="Not listed", annual=None, posted="",
+         source="CareerBuilder (via web search)",
+         url="https://www.careerbuilder.com/job-details/emergency-medicine-physician-assistant-oelwein-ia--81c9044a-8ef2-4022-9478-a95704f544ec",
+         hook="A critical access emergency department in Oelwein with physician coverage on site and flexible PRN "
+              "options is the kind of Iowa emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, whether PRN is an option, the pay, and how the "
+             "physician coverage and backup work? My resume is attached.",
+         fit=[("ok", "Iowa emergency role with a PRN option, where you are licensed."),
+              ("ok", "A physician is on site, which suits about one year of experience better than sole-provider "
+                     "coverage."),
+              ("info", "Oelwein is in northeast Iowa, not far from Waterloo, so it could fit around your current "
+                       "schedule."),
+              ("warn", "Pay is not listed, and the posting has no date. Confirm both.")]),
+
+    dict(id="cass-health-prn-app-ed-atlantic", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. Cass Health (Cass County Memorial Hospital), Atlantic, Iowa: Advanced Practice "
+            "Provider (Nurse Practitioner or Physician Assistant), Emergency Department, PRN. Pay is not listed. "
+            + NOTOPEN_TEXT),
+         title="Advanced Practice Provider, Emergency Department (PRN)", employer="Cass Health",
+         location="Atlantic, IA", pay="Not listed", annual=None, posted="", source="JobTarget (via web search)",
+         url="https://www.jobtarget.com/jobs/jt-a4zn9y5v5p/advanced-practice-provider-emergency-department-atlantic-iowa",
+         hook="A PRN emergency department role for NPs and PAs at Cass Health in Atlantic is the kind of Iowa "
+              "emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the PRN schedule, the pay, and the experience "
+             "expected? My resume is attached.",
+         fit=[("ok", "Iowa PRN emergency role open to PAs, where you are licensed."),
+              ("warn", "The listing asks for an experienced provider. Ask how much emergency experience is expected."),
+              ("warn", "Pay is not listed, and the posting has no date. Confirm both."),
+              ("info", "Atlantic is in southwest Iowa, a long drive from Waterloo.")]),
+
+    dict(id="unitypoint-marshalltown-prn-em-app", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. UnityPoint Health, Emergency Medicine Advanced Practitioner (PRN), "
+            "Marshalltown, Iowa, listed on UnityPoint's careers site. Pay is not listed in the summary. "
+            + NOTOPEN_TEXT),
+         title="Emergency Medicine Advanced Practitioner (PRN), Marshalltown", employer="UnityPoint Health",
+         location="Marshalltown, IA", pay="Not listed", annual=None, posted="", source="UnityPoint careers (via web search)",
+         url="https://physiciansproviders-unitypoint.icims.com/jobs/166993/emergency-medicine---advanced-practitioner-prn---marshalltown%2c-ia/job",
+         hook="A PRN emergency medicine role with UnityPoint Health in Marshalltown would build on the emergency "
+              "department work I do now within the same system.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the PRN schedule, the pay, and how it fits with an "
+             "existing UnityPoint Health position? My resume is attached.",
+         fit=[("ok", "Iowa PRN emergency role, where you are licensed."),
+              ("warn", "UnityPoint Health is your current employer. Check your contract and with your manager before "
+                       "applying for a second position in the same system."),
+              ("warn", "Pay is not listed, and the posting has no date. Confirm both."),
+              ("info", "Marshalltown is in central Iowa, about 75 miles from Waterloo.")]),
+
+    dict(id="77-consultants-np-pa-em-lafayette-in", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary. Full posting not captured. 77 consultants, Nurse Practitioner, Physician Assistant, "
+            "Emergency Medicine, Lafayette, Indiana, contractor, on site, $104.9–135.7k a year annualized, with "
+            "medical and retirement. Posted about 14 days before this search (about Nov 17, 2026). No hourly rate "
+            "is shown. " + NOTOPEN_TEXT),
+         title="Nurse Practitioner, Physician Assistant, Emergency Medicine", employer="77 consultants",
+         location="Lafayette, IN", pay="$104.9–135.7k/yr annualized", annual=None, posted="2026-11-17", source=ZR,
+         url=zr("CpQBChZTZHdpM2ZhZllGMGZvbmt0REN1bjhREiQwMWEyMzFlOC0xNWU4LTdmMDktYmMzMi1kNjQ3MGE1ZmZlZDkaUEFBSHFTRF8tV2E2dDhLRU5WOGcyOF9RdUlWNmo3Sk9mVVphb3YwTGxnSnJuWGFkU3BkZUhBZU5lS3pkSG5DX1IzYnplYlpjcEo4YXJrLVo3IMmtBRABGMmtBQ%3D%3D"),
+         hook="An emergency medicine role open to PAs in Lafayette, Indiana is the kind of Indiana emergency work I am "
+              "looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me the facility, the schedule, whether this is a contract or locum role, and the hourly "
+             "rate? My resume is attached.",
+         fit=[("ok", "Indiana emergency medicine role open to PAs, where you are licensed."),
+              ("warn", "Pay is shown only as an annualized $104.9–135.7k. Ask for the hourly rate and whether it "
+                       "reaches $100/hr."),
+              ("warn", "Recruiter posting. The facility, schedule and contract terms were not captured."),
+              ("info", "Lafayette is in west-central Indiana, a long drive from Waterloo, Iowa.")]),
 ]
