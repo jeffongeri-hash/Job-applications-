@@ -1426,7 +1426,7 @@ ROLES = [
               ("warn", "Requirements were not captured. Check whether it asks for coordinator experience or a "
                        "therapeutic area you have not worked in.")]),
 
-    dict(id="mercyone-elkader-locum-pa-em-152", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=0, desc=(
+    dict(id="mercyone-elkader-locum-pa-em-152", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
             "Search summary, undated. DocCafe lists several postings for Locum Physician Assistant (PA), Emergency "
             "Medicine, Elkader, Iowa. A web search summary gives a locum rate of $152 an hour, with overtime at $212 "
             "an hour and lodging and travel reimbursement, and describes the PA as the sole on-site provider covering "
@@ -1444,8 +1444,9 @@ ROLES = [
              "coverage is supported with physician backup, and the credentialing steps? My resume is attached.",
          fit=[("ok", "Iowa locum PA role in emergency medicine, where you are licensed, at $152/hr, well above your "
                      "$100 target."),
-              ("warn", "The listing is undated, and one of the Elkader postings covered December 2025 through May "
-                       "2026. Confirm there is a current assignment."),
+              ("warn", "Likely stale. A January 2027 search found the dated Elkader locum windows (Dec 24, 2025 to May 24, "
+                       "2026) have ended, and it attributes the $152/hr posting to 365 Healthcare with no date. Confirm "
+                       "there is a current assignment before spending time on it."),
               ("warn", "Reported as the sole on-site provider covering the ED and the Med/Surg unit. That is a lot "
                        "with about one year of experience. Ask about physician backup and transfer support."),
               ("info", "Elkader is in northeast Iowa. Lodging and travel reimbursement are listed."),
@@ -1545,4 +1546,201 @@ ROLES = [
                        "reaches $100/hr."),
               ("warn", "Recruiter posting. The facility, schedule and contract terms were not captured."),
               ("info", "Lafayette is in west-central Indiana, a long drive from Waterloo, Iowa.")]),
+
+    # ------------------------------------------------------------------ Monthly search, Jan 1, 2027
+    dict(id="kaiser-pa2-roseville-ed-urgent-care-eves", group=G_ED, kind="pa", track="ed", desc=(
+            "Search summary. Full posting not captured. Kaiser Permanente, Physician Assistant II, Roseville "
+            "ED/Urgent Care, 32 hours, evenings, Roseville, California, part time, $117.36–124.52 an hour. Posted "
+            "Dec 30, 2026."),
+         title="Physician Assistant II, Roseville ED/Urgent Care (32 hours, evenings)", employer="Kaiser Permanente",
+         location="Roseville, CA", pay="$117.36–124.52/hr (part time, 32 hrs)", annual=207200, posted="2026-12-30",
+         source=IND, url="https://to.indeed.com/aatvq2gwttrk",
+         hook="Kaiser's evening emergency and urgent care PA role in Roseville matches the emergency work I do now.",
+         gap="If the Physician Assistant II level asks for more years of PA experience than my year of full-time "
+             "emergency practice, I would welcome being considered for a level that fits.",
+         fit=[LIC, ("gap", "The earlier Kaiser PA II posting in Roseville asked for 3 years as a PA in the last 5. You "
+                           "have about 1 year, so this level may be out of reach. Ask whether a Physician Assistant I "
+                           "opening exists."),
+              ("ok", "Emergency and urgent care in Roseville, and the pay is far above your minimum."),
+              ("warn", "Kaiser PA postings have required an issued California PA license at hire. Yours is expected "
+                       "this month, so confirm it is issued before applying."),
+              ("warn", "Part time (32 hours) on evenings. Posting details were not captured.")]),
+
+    dict(id="quality-health-partners-pa-sacramento", group=G_PRIM, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. Quality Health Partners, Physician Assistant, Sacramento, "
+            "California, full time, $130–210k a year. Posted Dec 31, 2026. The same employer posted a Nurse "
+            "Practitioner role the same day. The specialty was not shown."),
+         title="Physician Assistant", employer="Quality Health Partners", location="Sacramento, CA",
+         pay="$130–210k/yr", annual=210000, posted="2026-12-31", source=IND, url="https://to.indeed.com/aadlq9s98nfz",
+         hook="A full-time PA role in Sacramento would use the range of cases I manage in the emergency department "
+              "and my primary care and family medicine rotations.",
+         gap="I do not know the specialty or setting yet, and I would welcome a conversation about what the role "
+             "needs.",
+         fit=[LIC, ("ok", "Local to Sacramento, full time, and the pay is well above your minimum."),
+              ("warn", "The specialty and setting were not shown. The pay range is very wide ($130–210k), so ask where "
+                       "a new PA would sit."),
+              ("warn", "Posting details were not captured. Read the full listing.")]),
+
+    dict(id="health-and-life-org-pa-sacramento", group=G_PRIM, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. Health and Life Organization, Physician Assistant, "
+            "Sacramento, California, full time, $150–173.8k a year. Posted Jan 1, 2027. The same employer posted "
+            "Family Nurse Practitioner and Mobile Family Nurse Practitioner roles the same day, so this may be a "
+            "primary care or mobile clinic role."),
+         title="Physician Assistant", employer="Health and Life Organization", location="Sacramento, CA",
+         pay="$150–173.8k/yr", annual=173800, posted="2027-01-01", source=IND, url="https://to.indeed.com/aa8mpmshkh2s",
+         hook="A full-time PA role in Sacramento would use the range of cases I manage in the emergency department "
+              "and my primary care and family medicine rotations.",
+         gap="I have not worked as a PA in an outpatient primary care clinic, and I would expect to be trained in the "
+             "clinic's workflow.",
+         fit=[LIC, ("ok", "Local to Sacramento, full time, and the pay is well above your minimum."),
+              ("warn", "The setting was not shown. It was posted alongside family and mobile NP roles, so it may be "
+                       "primary care or a mobile clinic. Read the full listing."),
+              ("warn", "Posting details were not captured.")]),
+
+    dict(id="protouch-immediate-care-np-pa-sacramento", group=G_ED, kind="pa", track="urgent", desc=(
+            "Search summary. Full posting not captured. Protouch Staffing, Immediate Care Nurse Practitioner / "
+            "Physician Assistant, Sacramento, California, full time, on site, $130–170k a year, with medical, "
+            "vision, dental, paid time off, life insurance and retirement. Posted about 23 days before this search "
+            "(about Dec 9, 2026). This is a staffing company posting."),
+         title="Immediate Care Nurse Practitioner / Physician Assistant", employer="Protouch Staffing",
+         location="Sacramento, CA", pay="$130–170k/yr", annual=170000, posted="2026-12-09", source=ZR,
+         url=zr("CpwBChZUU2ZYdWktaDRRRzBGanhVS1dqdjdREiQwMWEyZDE4Yy1mNzFmLTc2MzEtYTYxNi0xMWZjNWNkM2QzNzcaWEFBR0U5dk5naUxkcTRHcXJOelZPRElfTXJYcFpNNnZ5WnF2UG9EYU4zdVpyYXdrbU9zWlp6YzNvWFN2NlhTU3UwOHdRZzJoNng0dF9QaldkYzZKOXB3Uzkgya0FEAEYya0F"),
+         hook="An immediate care role in Sacramento open to PAs matches the pace and breadth of my emergency "
+              "department experience.",
+         fit=[LIC, ("ok", "Immediate care fits your ED experience, local to Sacramento, and the pay is well above "
+                          "your minimum."),
+              ("info", "Staffing company posting. Ask which clinic the role is at."),
+              ("warn", "Posting details were not captured. Read the full listing for scope and schedule.")]),
+
+    dict(id="va-mather-hpact-pa-primary-care", group=G_OTHER, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. Department of Veterans Affairs, Physician Assistant, HPACT "
+            "Primary Care, Mather, California (Sacramento area), full time, on site, $148,228 a year. Posted about "
+            "17 days before this search (about Dec 15, 2026). It is a federal job posted on USAJOBS."),
+         title="Physician Assistant, HPACT Primary Care (Mather)", employer="Department of Veterans Affairs",
+         location="Mather, CA", pay="$148k/yr", annual=148228, posted="2026-12-15", source=ZR,
+         url=zr("CpQBChYxZUJGQ25CYlc3THN6SGdnU2VvOWlnEiQwMWEyZDE4Yy1mNzFmLTc2MzctYTJjMC05YTkyZGZlYjQ5YTkaUEFBSGR3a1JXR3JVU2NoMGNHN0g5d2o3Y0l2b083allqanFVYVpkQmZFcURXcThNM3FYcTloaGRoTWN0dnpxTEtEcTJwSkoxUUxOb2VDRXdsIMmtBRACGMmtBSJBaHR0cHM6Ly93d3cudXNham9icy5nb3Y6NDQzL2pvYi84OTY1MzQ2MDA_dXRtX3NvdXJjZT16aXByZWNydWl0ZXI%3D"),
+         hook="A primary care PA role on a VA team in the Sacramento area would build on my primary care, family "
+              "medicine and internal medicine rotations.",
+         gap="I have not worked as a PA in outpatient primary care or with a homeless patient aligned care team, and "
+             "I would expect to be trained.",
+         fit=[("ok", "Local, full time, and the pay is above your $110k minimum."),
+              ("info", "VA jobs are usually open to PAs with an active license from any state, so your Iowa or Indiana "
+                       "license may qualify before your California license is issued. Confirm in the USAJOBS posting."),
+              ("warn", "Federal application through USAJOBS, with its own steps and timeline. Read the full posting for "
+                       "the grade and experience required."),
+              ("warn", "HPACT is a team for veterans experiencing homelessness, which is a different population from "
+                       "your ED work.")]),
+
+    dict(id="alignment-field-remote-np-pa-sacramento", group=G_PRIM, kind="pa", track="primary", desc=(
+            "Search summary. Full posting not captured. Alignment Healthcare, Field Remote Nurse Practitioner or "
+            "Physician Assistant (title says it must be able to conduct home visits in the Sacramento area), "
+            "Sacramento, California, full time, $113.3–170k a year. Posted about 11 days before this search (about "
+            "Dec 21, 2026). Alignment also has a Modesto home visits role already on this page."),
+         title="Field Remote Nurse Practitioner or Physician Assistant (home visits, Sacramento)",
+         employer="Alignment Healthcare", location="Sacramento, CA", pay="$113.3–170k/yr", annual=169999,
+         posted="2026-12-21", source=ZR,
+         url=zr("CpQBChZ6dFJqMlpTVWJCSlM5V3lfbUd6NXR3EiQwMWEyZDE4Yy1mNzFmLTc2MzQtYjZlMS1mNGVkYzYyNjRjYTkaUEFBRzNnemtrMjdTWS1Jc21rNDduZ1NXM2w4T1R3ZVg2VmoxcW1HQ2JRT3ZkVEVPYnBuQmY3QUJjMVhDRGpQQ3RXekhxRGtrQ1d3b254Rjl0IMmtBRACGMmtBSLXAWh0dHBzOi8vYWxpZ25tZW50aGVhbHRoY2FyZS53ZDEyLm15d29ya2RheWpvYnMuY29tL2FoY19leHRlcm5hbC9qb2IvRmllbGQtUmVtb3RlLU51cnNlLVByYWN0aXRpb25lci1vci1QaHlzaWNpYW4tQXNzaXN0YW50LS0tTXVzdC1iZS1hYmxlLXRvLWNvbmR1Y3QtaG9tZS12aXNpdHMtaW4tU2FjcmFtZW50by0tQ0EtX1IyOTc1L2FwcGx5P3V0bV9zb3VyY2U9emlwcmVjcnVpdGVy"),
+         hook="A field role doing home visits in the Sacramento area would use the range of acute and chronic "
+              "problems I manage in the emergency department.",
+         gap="I have not worked in home-based care, and I would expect to be trained in the program's workflow.",
+         fit=[LIC, ("ok", "Local, full time, and the top of the range is well above your minimum."),
+              ("warn", "The low end ($113.3k) is near your $110k minimum. Ask where a new PA would fall."),
+              ("warn", "Home visits mean working mostly alone in patients' homes. Ask about supervision and support."),
+              ("warn", "Posting details were not captured. Read the full listing.")]),
+
+    dict(id="amn-locum-em-np-pa-eureka-ca", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=1, desc=(
+            "Search summary. Full posting not captured. AMN Healthcare, Emergency Medicine Nurse Practitioner or "
+            "Physician Assistant (NP/PA), Eureka, California, locum tenens, $97–105 an hour. Posted Dec 10, 2026. "
+            "Greenstaff Medical listed a PA temporary role and an NP locum in Eureka the same day, so it may be the "
+            "same site. " + NOTOPEN_TEXT),
+         title="Emergency Medicine NP/PA (Eureka, CA)", employer="AMN Healthcare", location="Eureka, CA",
+         pay="$97–105/hr", annual=None, posted="2026-12-10", source=IND, url="https://to.indeed.com/aat7pbqnrpry",
+         hook="A locum emergency medicine assignment in Eureka open to PAs is the kind of California emergency work "
+              "I am looking for.",
+         ask="Could you tell me the dates and shifts, the hourly rate, and how soon my California license would need to "
+             "be issued? My resume is attached.",
+         fit=[LIC, ("ok", "Open to PAs in emergency medicine, and $97–105/hr brackets your $100 target."),
+              ("warn", "Eureka is on the north coast, about 270 miles from Sacramento, so it is not a commute from where "
+                       "you plan to live."),
+              ("warn", "Your California license is expected this month. Credentialing cannot finish until it is "
+                       "issued."),
+              ("info", "The range may be an all-inclusive estimate, so ask what the base rate is."),
+              COMMON]),
+
+    dict(id="rush-medical-np-pa-em-chicago", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=3, desc=(
+            "Search summary. Full posting not captured. Rush Medical Group, Nurse Practitioner or Physician "
+            "Assistant, Emergency Medicine, Chicago, Illinois (Chicago Tower Building emergency entrance), full "
+            "time or per diem, on site, $55.94–88.11 an hour, with medical and vision. Posted about two days before "
+            "this search (Dec 30, 2026)."),
+         title="Nurse Practitioner or Physician Assistant, Emergency Medicine (Chicago)", employer="Rush Medical Group",
+         location="Chicago, IL", pay="$55.94–88.11/hr", annual=None, posted="2026-12-30", source=ZR,
+         url=zr("CpQBChY0Qm9KZVAzVC1ITGNDTTdfZ3ZhYTFnEiQwMWEyZDE4Yy1mNzY0LTdiMWUtOWI1NC0xNDc5NWI3ZDA0NzkaUEFBSGtiYThIcVlrT3NkNi1SUWJlRVpGOUZZQndWeVNrWTZ5cGR0c1JmMzNQUmQxUHZ3eEdHT0JFV1I1cVVhUk9mcUU4NGFERURoNHFmWVA1IMmtBRACGMmtBSK3AWh0dHBzOi8vcnVzaC53ZDUwMS5teXdvcmtkYXlqb2JzLmNvbS9Kb2luUnVzaC9qb2IvQ2hpY2Fnby1Ub3dlci1CdWlsZGluZy1FbWVyZ2VuY3ktRW50cmFuY2UvTnVyc2UtUHJhY3RpdGlvbmVyLW9yLVBoeXNpY2lhbi1Bc3Npc3RhbnQtLS1FbWVyZ2VuY3ktTWVkaWNpbmVfUkVRMDAzMjA3OC0xP3J4X3A9W2NsaWNrX2lkXQ%3D%3D"),
+         hook="A per diem emergency medicine role open to PAs at Rush in Chicago would use the volume and acuity I "
+              "see in the emergency department now.",
+         license_line="I am licensed as a PA in Iowa and Indiana, and my Illinois license application is in process.",
+         ask="Could you tell me whether the per diem option is available, the schedule, and the Illinois licensure and "
+             "credentialing steps? My resume is attached.",
+         fit=[("gap", "Your Illinois license is in process. Credentialing cannot finish until it is issued."),
+              ("warn", "Pay tops out around $88/hr, under your $100 target."),
+              ("info", "Direct hospital employer, with full-time and per diem options, in a large academic ED."),
+              ("warn", "Posting details were not captured. Read the full listing.")]),
+
+    dict(id="mitchell-county-prn-ed-osage-ia", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary. Mitchell County Regional Health Center, Osage, Iowa: PRN emergency department position "
+            "for an ARNP or PA, listed as posted Nov 7, 2026. A web search summary describes a 25-bed critical access "
+            "hospital with a Level 4 trauma emergency room seeing about 3,200 visits a year, where the PA works under "
+            "the supervision of approved physicians. Pay is not listed. The link is a job aggregator page. "
+            + NOTOPEN_TEXT),
+         title="PRN Emergency Department ARNP or PA", employer="Mitchell County Regional Health Center",
+         location="Osage, IA", pay="Not listed", annual=None, posted="2026-11-07",
+         source="Learn4Good (via web search)",
+         url="https://www.learn4good.com/jobs/iowa/nursing/5604124954/e/",
+         hook="A PRN emergency department role at a critical access hospital in Osage, with physician supervision, is "
+              "the kind of Iowa emergency work I am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the PRN schedule, the pay, and how physician "
+             "supervision works in the emergency department? My resume is attached.",
+         fit=[("ok", "Iowa PRN emergency role open to PAs, where you are licensed, at a lower-volume ED (about 3,200 "
+                     "visits a year)."),
+              ("ok", "The PA works under the supervision of approved physicians."),
+              ("warn", "Pay is not listed. Ask whether it reaches $100/hr."),
+              ("warn", "The link is an aggregator page, and the posting is from early November. Confirm it is still "
+                       "open."),
+              ("info", "Osage is in north-central Iowa, within a couple of hours of Waterloo.")]),
+
+    dict(id="unitypoint-sioux-city-prn-em-app", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. UnityPoint Health, Emergency Medicine APP (PRN), Sioux City, Iowa, listed on "
+            "UnityPoint's careers site. Pay is not listed in the summary. " + NOTOPEN_TEXT),
+         title="Emergency Medicine APP (PRN), Sioux City", employer="UnityPoint Health", location="Sioux City, IA",
+         pay="Not listed", annual=None, posted="", source="UnityPoint careers (via web search)",
+         url="https://physiciansproviders-unitypoint.icims.com/jobs/178520/emergency-medicine---app-prn---sioux-city%2c-ia/job",
+         hook="A PRN emergency medicine role with UnityPoint Health in Sioux City would build on the emergency "
+              "department work I do now within the same system.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me whether this role is still open, the PRN schedule, the pay, and how it fits with an "
+             "existing UnityPoint Health position? My resume is attached.",
+         fit=[("ok", "Iowa PRN emergency role, where you are licensed."),
+              ("warn", "UnityPoint Health is your current employer. Check your contract and with your manager before "
+                       "applying for a second position in the same system."),
+              ("warn", "Pay is not listed, and the posting has no date. Confirm both."),
+              ("info", "Sioux City is in far northwest Iowa, a long drive from Waterloo.")]),
+
+    dict(id="doccafe-130hr-em-pac-locum-iowa", group=G_LOCUM, kind="inquiry", track="locum", relocate=False, rank=2, desc=(
+            "Search summary, undated. DocCafe posting titled '$130/hr EM PA-C locums in Iowa', which appeared beside "
+            "the MercyOne Elkader locum postings and may be the same site. The staffing agency, dates and shifts were "
+            "not captured. The Elkader locum windows seen in the same search ran from December 2025 to May 2026, so "
+            "this may be out of date. " + NOTOPEN_TEXT),
+         title="$130/hr EM PA-C locums in Iowa", employer="DocCafe (agency not named)", location="Iowa",
+         pay="$130/hr", annual=None, posted="", source="DocCafe (via web search, not opened)",
+         url="https://www.doccafe.com/job/physician-assistant/emergency-medicine/20143185/130-hr-em-pa-c-locums-in-iowa",
+         hook="A locum emergency medicine assignment for PAs in Iowa at $130/hr is the kind of Iowa emergency work I "
+              "am looking for.",
+         license_line="I am licensed as a PA in Iowa and Indiana.",
+         ask="Could you tell me which facility and agency this is, the dates and shifts, whether it is still open, and "
+             "the credentialing steps? My resume is attached.",
+         fit=[("ok", "Iowa locum PA role in emergency medicine, where you are licensed, at $130/hr, well above your $100 "
+                     "target."),
+              ("warn", "The agency, facility and dates were not captured, and the listing is undated. It appeared with "
+                       "Elkader postings whose dates have ended, so it may be stale."),
+              COMMON]),
 ]
