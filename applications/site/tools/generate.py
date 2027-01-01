@@ -440,17 +440,27 @@ if __name__ == "__main__":
     assert "/*__DATA__*/null" in tpl
     import base64
     page = tpl.replace("/*__DATA__*/null", blob)
-    # artifact.html is the fragment published to claude.ai (the platform adds the document shell). It also carries
-    # the .docx files as base64, because a published page cannot link to files in the repo.
+    # artifact.html is the complete page published to claude.ai (the publish tool needs a full document). It also
+    # carries the .docx files as base64, because a published page cannot link to files in the repo.
     docs = {r["id"]: {k: base64.b64encode((SITE / r["docs"][k]).read_bytes()).decode() for k in ("letter", "resume")}
             for r in data}
-    (SITE / "artifact.html").write_text(page.replace("/*__DOCS__*/null", json.dumps(docs)))
+    search_meta = ('<meta name="claude:search" content="A private list of physician assistant and clinical research '
+                   'jobs, each with the posting link, job description, fit check, cover letter and resume. Search, sort, '
+                   'open a role, and download Word files. Looks like a clinical chart rack with a role list on the '
+                   'left. Also called a job tracker or job search board.">\n')
+
+    def full_page(body, viewport):
+        cut = body.index("</style>") + len("</style>")
+        head = body[:cut].replace("</title>\n", "</title>\n" + search_meta, 1)
+        shell = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+                 f'<meta name="viewport" content="{viewport}">\n')
+        return shell + head + "\n</head>\n<body>\n" + body[cut:] + "\n</body>\n</html>\n"
+
+    (SITE / "artifact.html").write_text(full_page(page.replace("/*__DOCS__*/null", json.dumps(docs)),
+                                                  "width=device-width, initial-scale=1"))
     page = page.replace("/*__DOCS__*/null", "null")
     # index.html is the same page with its own shell, for serving locally.
-    cut = page.index("</style>") + len("</style>")
-    shell = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n')
-    (SITE / "index.html").write_text(shell + page[:cut] + "\n</head>\n<body>\n" + page[cut:] + "\n</body>\n</html>\n")
+    (SITE / "index.html").write_text(full_page(page, "width=device-width, initial-scale=1, viewport-fit=cover"))
     print(f"{len(data)} roles, {len(data) * 2} documents, index.html {(SITE / 'index.html').stat().st_size // 1024} KB")
 
     # Weekly feed for the applicant's external application agent (see applications/feed/README.md).
